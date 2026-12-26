@@ -1,0 +1,3 @@
+168299a9436a515e70d07d5fbee808e060668d918cc730825b561f2cbd36f5fa  Holool-POS-0.1.5-Setup.exe
+9a08f2e5caffa314ad346aaef3337b1b8fc965c59cd67362e267224064cd87b9  Holool-POS-0.1.5-Setup.exe.blockmap
+78154c90dbb81edcc8938b76721cdd169bcb283c4ae50dc5a73f3e3253b33e54  latest.yml
